@@ -1,0 +1,7 @@
+target/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+*:Zone.Identifier
+.DS_Store

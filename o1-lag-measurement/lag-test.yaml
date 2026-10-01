@@ -1,0 +1,45 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: lag-test
+  labels:
+    app: lag-test
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: lag-test
+  template:
+    metadata:
+      labels:
+        app: lag-test
+    spec:
+      containers:
+        - name: web
+          image: nginx:1.27-alpine
+          ports:
+            - containerPort: 80
+          resources:
+            requests:
+              cpu: "50m"
+              memory: "32Mi"
+            limits:
+              cpu: "100m"
+              memory: "64Mi"
+          readinessProbe:
+            httpGet:
+              path: /
+              port: 80
+            periodSeconds: 1
+            initialDelaySeconds: 0
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: lag-test-svc
+spec:
+  selector:
+    app: lag-test
+  ports:
+    - port: 80
+      targetPort: 80

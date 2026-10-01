@@ -1,0 +1,46 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: lag-test-java
+  labels:
+    app: lag-test-java
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: lag-test-java
+  template:
+    metadata:
+      labels:
+        app: lag-test-java
+    spec:
+      containers:
+        - name: web
+          image: lag-test-java:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8080
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "192Mi"
+            limits:
+              cpu: "300m"
+              memory: "384Mi"
+          readinessProbe:
+            httpGet:
+              path: /
+              port: 8080
+            periodSeconds: 1
+            initialDelaySeconds: 0
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: lag-test-java-svc
+spec:
+  selector:
+    app: lag-test-java
+  ports:
+    - port: 80
+      targetPort: 8080
