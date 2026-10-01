@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: lag-test-java:latest
+          image: sammyb7/lag-test-java:1.0
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8080
