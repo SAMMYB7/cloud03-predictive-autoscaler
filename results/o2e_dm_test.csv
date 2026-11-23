@@ -1,0 +1,6 @@
+h_min,comparison,n,DM,p_value
+1,lstm vs persistence,40044,-51.56057956583783,0.0
+2,lstm vs persistence,40044,-57.86433425817346,0.0
+2,lstm vs prophet,40044,-19.2744008818344,2.084336467319949e-82
+5,lstm vs persistence,40044,-55.16120554657597,0.0
+10,lstm vs persistence,40044,-51.368648009907645,0.0

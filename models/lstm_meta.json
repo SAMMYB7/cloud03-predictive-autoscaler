@@ -1,0 +1,35 @@
+{
+  "look_back_min": 120,
+  "hidden": 64,
+  "horizons_min": [
+    1,
+    2,
+    5,
+    10
+  ],
+  "features": [
+    "log1p_norm",
+    "sin_tod",
+    "cos_tod"
+  ],
+  "log1p_mean": 3.6661976601844124,
+  "log1p_std": 0.7619975749500595,
+  "seed": 5,
+  "splits": {
+    "train": [
+      "1995-07-01",
+      "1995-07-24 23:59"
+    ],
+    "val": [
+      "1995-07-25",
+      "1995-07-31 23:59"
+    ],
+    "test": [
+      "1995-08-01",
+      "1995-08-31 23:59"
+    ]
+  },
+  "source": "data/processed/nasa_per_minute.csv",
+  "test_h2_MAE_mean_5seeds": 10.498124226554102,
+  "test_h2_MAE_std_5seeds": 0.014624775409137999
+}

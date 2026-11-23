@@ -5,3 +5,7 @@ __pycache__/
 .vscode/
 *:Zone.Identifier
 .DS_Store
+data/
+.venv/
+
+COMMIT_MSG*.txt
