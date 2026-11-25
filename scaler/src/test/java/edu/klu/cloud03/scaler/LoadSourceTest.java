@@ -15,6 +15,7 @@ class LoadSourceTest {
         assertTrue(c.toTrace(LocalDateTime.of(2026, 11, 26, 10, 5)).isEmpty());
         c.set(LocalDateTime.of(1995, 8, 31, 6, 0), LocalDateTime.of(2026, 11, 26, 10, 0));
         assertEquals(LocalDateTime.of(1995, 8, 31, 6, 5), c.toTrace(LocalDateTime.of(2026, 11, 26, 10, 5)).get());
+        assertTrue(c.toTrace(LocalDateTime.of(2026, 11, 26, 9, 59)).isEmpty());
     }
 
     @Test

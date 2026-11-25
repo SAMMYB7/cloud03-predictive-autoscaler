@@ -108,4 +108,8 @@ public class ScaleDecider {
         }
         return f[last];
     }
+
+    public void close() {
+        pool.shutdownNow();
+    }
 }

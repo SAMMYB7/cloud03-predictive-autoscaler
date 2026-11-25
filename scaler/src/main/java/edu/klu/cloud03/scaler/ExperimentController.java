@@ -44,4 +44,16 @@ public class ExperimentController {
         clock.clear();
         return clock();
     }
+
+    public record SettingsRequest(String mode, Boolean g1) {}
+
+    @PostMapping("/settings")
+    public ScaleDecider.Settings setSettings(@RequestBody SettingsRequest r) {
+        return svc.updateSettings(r.mode(), r.g1());
+    }
+
+    @GetMapping("/settings")
+    public ScaleDecider.Settings settings() {
+        return svc.settings();
+    }
 }

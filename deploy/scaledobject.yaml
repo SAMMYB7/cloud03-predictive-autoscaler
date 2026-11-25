@@ -13,3 +13,8 @@ spec:
         url: "http://predictive-scaler-svc.default.svc.cluster.local/api/scale"
         valueLocation: "desiredReplicas"
         targetValue: "1"
+  advanced:
+    horizontalPodAutoscalerConfig:
+      behavior:
+        scaleDown:
+          stabilizationWindowSeconds: 300

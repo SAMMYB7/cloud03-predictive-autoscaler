@@ -7,5 +7,5 @@ for i in $(seq 1 "$N"); do
   kubectl scale deploy/"$D" --replicas="$MAX" >/dev/null
   kubectl rollout status deploy/"$D" --timeout=300s >/dev/null
   sleep 20
-  echo "cycle $i: $(curl -s localhost:8080/api/horizon | grep -o '"samples".*"medianSeconds":[^,]*')"
+  echo "cycle $i: $(curl -s ${SCALER:-localhost:8080}/api/horizon | grep -o '"samples".*"medianSeconds":[^,]*')"
 done

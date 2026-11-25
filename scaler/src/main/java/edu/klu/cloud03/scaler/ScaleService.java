@@ -13,7 +13,7 @@ import java.util.Optional;
 public class ScaleService {
     private final Forecaster forecaster;
     private final HorizonTracker tracker;
-    private final ScaleDecider decider;
+    private volatile ScaleDecider decider;
     private final LoadHistory history = new LoadHistory(1440);
     private final ForecastErrorTracker errors = new ForecastErrorTracker(10, 5);
     private int lastReplicas = 0;
@@ -67,5 +67,22 @@ public class ScaleService {
         history.clear();
         errors.clear();
         last = null;
+    }
+
+    public synchronized ScaleDecider.Settings updateSettings(String mode, Boolean g1) {
+        if (mode != null && !mode.equalsIgnoreCase("predictive") && !mode.equalsIgnoreCase("reactive"))
+            throw new IllegalArgumentException("mode must be predictive or reactive");
+        ScaleDecider.Settings o = decider.settings();
+        ScaleDecider.Settings n = new ScaleDecider.Settings(o.capacityPerPod(), o.minReplicas(), o.maxReplicas(), o.maxStep(),
+                g1 != null ? g1 : o.g1Enabled(), mode != null ? mode.equalsIgnoreCase("predictive") : o.predictive(),
+                o.forecastTimeoutMs(), o.maxRecentSmape());
+        ScaleDecider old = decider;
+        decider = new ScaleDecider(forecaster::forecast, forecaster.meta().horizonsMin(), n);
+        old.close();
+        return n;
+    }
+
+    public ScaleDecider.Settings settings() {
+        return decider.settings();
     }
 }

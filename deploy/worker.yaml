@@ -19,13 +19,15 @@ spec:
     spec:
       containers:
         - name: web
-          image: cloud03-worker:2.0
+          image: cloud03-worker:2.1
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8080
           env:
             - name: WORK_ITERATIONS
               value: "5000000"
+            - name: WARMUP_SECONDS
+              value: "0"
           resources:
             requests:
               cpu: "100m"

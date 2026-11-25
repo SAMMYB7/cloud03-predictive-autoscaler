@@ -50,7 +50,7 @@ public class PrometheusLoadSource {
         LocalDateTime minute = minuteEnd.minusMinutes(1);
         Optional<LocalDateTime> trace = clock.toTrace(minute);
         if (trace.isEmpty()) {
-            lastStatus = "waiting for POST /api/clock";
+            lastStatus = "waiting for clock start";
             return;
         }
         try {

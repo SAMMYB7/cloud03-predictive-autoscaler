@@ -46,7 +46,7 @@ spec:
       serviceAccountName: predictive-scaler
       containers:
         - name: scaler
-          image: predictive-scaler:0.2.0
+          image: predictive-scaler:0.4.0
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8080

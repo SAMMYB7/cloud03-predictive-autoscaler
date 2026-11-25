@@ -13,24 +13,30 @@ import java.util.Optional;
 @Component
 public class LoadClock {
     private volatile Duration offset;
+    private volatile LocalDateTime realStart;
 
-    public void set(LocalDateTime traceStart, LocalDateTime realStart) {
-        offset = Duration.between(realStart, traceStart);
+    public synchronized void set(LocalDateTime traceStart, LocalDateTime realStart) {
+        this.realStart = realStart;
+        this.offset = Duration.between(realStart, traceStart);
     }
 
-    public void clear() {
+    public synchronized void clear() {
         offset = null;
+        realStart = null;
     }
 
     public Optional<LocalDateTime> toTrace(LocalDateTime realMinute) {
         Duration o = offset;
-        return o == null ? Optional.empty() : Optional.of(realMinute.plus(o));
+        LocalDateTime rs = realStart;
+        if (o == null || rs == null || realMinute.isBefore(rs)) return Optional.empty();
+        return Optional.of(realMinute.plus(o));
     }
 
     public Map<String, Object> status() {
         LocalDateTime now = LocalDateTime.now(ZoneOffset.UTC).truncatedTo(ChronoUnit.MINUTES);
         Map<String, Object> m = new LinkedHashMap<>();
         m.put("realNowUtc", now.toString());
+        m.put("realStartUtc", realStart == null ? null : realStart.toString());
         m.put("traceNow", toTrace(now).map(LocalDateTime::toString).orElse(null));
         m.put("offsetMinutes", offset == null ? null : offset.toMinutes());
         return m;
