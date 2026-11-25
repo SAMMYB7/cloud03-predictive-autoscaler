@@ -17,6 +17,9 @@ import org.springframework.stereotype.Component;
 import java.time.Duration;
 import java.time.Instant;
 import java.util.*;
+import java.util.concurrent.Executors;
+import java.util.concurrent.ScheduledExecutorService;
+import java.util.concurrent.TimeUnit;
 
 @Component
 public class HorizonTracker {
@@ -30,7 +33,12 @@ public class HorizonTracker {
     private final Instant startedAt = Instant.now();
     private final Set<String> seen = Collections.synchronizedSet(new HashSet<>());
     private final Deque<Sample> recent = new ArrayDeque<>();
-    private KubernetesClient client;
+    private final ScheduledExecutorService retry = Executors.newSingleThreadScheduledExecutor(r -> {
+        Thread t = new Thread(r, "horizon-connect");
+        t.setDaemon(true);
+        return t;
+    });
+    private volatile KubernetesClient client;
     private SharedIndexInformer<EndpointSlice> informer;
     private volatile String status = "not started";
 
@@ -44,6 +52,10 @@ public class HorizonTracker {
 
     @PostConstruct
     void start() {
+        retry.execute(this::connect);
+    }
+
+    private void connect() {
         try {
             client = new KubernetesClientBuilder().build();
             informer = client.discovery().v1().endpointSlices().inNamespace(namespace)
@@ -66,8 +78,11 @@ public class HorizonTracker {
             status = "watching " + namespace + "/" + service;
             log.info("Horizon tracker {}", status);
         } catch (Exception e) {
-            status = "kubernetes unavailable: " + e.getMessage();
-            log.warn("Horizon tracker disabled: {}", e.getMessage());
+            if (client != null) client.close();
+            client = null;
+            status = "kubernetes unavailable, retrying every 30 s: " + e.getMessage();
+            log.warn("Horizon tracker: {}", status);
+            retry.schedule(this::connect, 30, TimeUnit.SECONDS);
         }
     }
 
@@ -127,6 +142,7 @@ public class HorizonTracker {
 
     @PreDestroy
     void stop() {
+        retry.shutdownNow();
         if (informer != null) informer.close();
         if (client != null) client.close();
     }
