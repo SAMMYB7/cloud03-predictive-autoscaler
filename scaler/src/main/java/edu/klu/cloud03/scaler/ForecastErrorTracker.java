@@ -39,4 +39,9 @@ public class ForecastErrorTracker {
     public synchronized int count() {
         return errors.size();
     }
+
+    public synchronized void clear() {
+        pending.clear();
+        errors.clear();
+    }
 }

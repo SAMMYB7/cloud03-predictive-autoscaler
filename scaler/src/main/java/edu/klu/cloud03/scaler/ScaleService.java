@@ -62,4 +62,10 @@ public class ScaleService {
         m.put("lastDecision", last);
         return m;
     }
+
+    public synchronized void reset() {
+        history.clear();
+        errors.clear();
+        last = null;
+    }
 }

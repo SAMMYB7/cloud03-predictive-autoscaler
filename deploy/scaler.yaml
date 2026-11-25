@@ -46,7 +46,7 @@ spec:
       serviceAccountName: predictive-scaler
       containers:
         - name: scaler
-          image: predictive-scaler:0.1.0
+          image: predictive-scaler:0.2.0
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8080
@@ -57,6 +57,8 @@ spec:
               value: "20"
             - name: SCALER_GUARD_G1
               value: "true"
+            - name: SCALER_LOAD_SOURCE
+              value: "prometheus"
           resources:
             requests:
               cpu: "250m"

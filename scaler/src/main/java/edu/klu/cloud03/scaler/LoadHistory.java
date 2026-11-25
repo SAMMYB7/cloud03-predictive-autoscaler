@@ -41,4 +41,8 @@ public class LoadHistory {
     public synchronized int size() {
         return counts.size();
     }
+
+    public synchronized void clear() {
+        counts.clear();
+    }
 }
