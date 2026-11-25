@@ -1,0 +1,15 @@
+apiVersion: keda.sh/v1alpha1
+kind: ScaledObject
+metadata:
+  name: lag-test-java-scaler
+spec:
+  scaleTargetRef:
+    name: lag-test-java
+  minReplicaCount: 1
+  maxReplicaCount: 10
+  triggers:
+    - type: metrics-api
+      metadata:
+        url: "http://predictive-scaler-svc.default.svc.cluster.local/api/scale"
+        valueLocation: "desiredReplicas"
+        targetValue: "1"
