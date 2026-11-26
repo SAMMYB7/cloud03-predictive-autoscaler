@@ -1,0 +1,24 @@
+replay fast_R started: trace 1995-08-31T07:00 for 120 min
+job.batch/replay condition met
+START,fast_R,trace=1995-08-31T07:00,minutes=120,realStartUtc=2026-11-25T21:48:00.000Z
+TOTAL,fast_R,sent=9397,ok=8808,slow=493,failed=96,slo_ok_pct=93.73,violation_pct=6.27,p95_ms=2204
+replay fast_P started: trace 1995-08-31T07:00 for 120 min
+job.batch/replay condition met
+START,fast_P,trace=1995-08-31T07:00,minutes=120,realStartUtc=2026-11-25T23:55:00.000Z
+TOTAL,fast_P,sent=9397,ok=8635,slow=657,failed=105,slo_ok_pct=91.89,violation_pct=8.11,p95_ms=2614
+replay fast_P0 started: trace 1995-08-31T07:00 for 120 min
+job.batch/replay condition met
+START,fast_P0,trace=1995-08-31T07:00,minutes=120,realStartUtc=2026-11-26T02:02:00.000Z
+TOTAL,fast_P0,sent=9397,ok=5272,slow=403,failed=3722,slo_ok_pct=56.10,violation_pct=43.90,p95_ms=10143
+replay slow_P0 started: trace 1995-08-31T07:00 for 120 min
+job.batch/replay condition met
+START,slow_P0,trace=1995-08-31T07:00,minutes=120,realStartUtc=2026-11-26T04:24:00.000Z
+TOTAL,slow_P0,sent=9397,ok=5343,slow=1130,failed=2924,slo_ok_pct=56.86,violation_pct=43.14,p95_ms=10616
+replay slow_P started: trace 1995-08-31T07:00 for 120 min
+job.batch/replay condition met
+START,slow_P,trace=1995-08-31T07:00,minutes=120,realStartUtc=2026-11-26T06:31:00.000Z
+TOTAL,slow_P,sent=9397,ok=7761,slow=1443,failed=193,slo_ok_pct=82.59,violation_pct=17.41,p95_ms=4405
+replay slow_R started: trace 1995-08-31T07:00 for 120 min
+job.batch/replay condition met
+START,slow_R,trace=1995-08-31T07:00,minutes=120,realStartUtc=2026-11-26T08:38:00.000Z
+TOTAL,slow_R,sent=9397,ok=7781,slow=1300,failed=316,slo_ok_pct=82.80,violation_pct=17.20,p95_ms=5553

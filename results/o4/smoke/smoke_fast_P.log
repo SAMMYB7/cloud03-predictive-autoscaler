@@ -1,0 +1,64 @@
+PREROLL,smoke_fast_P,360s
+START,smoke_fast_P,trace=1995-08-31T07:00,minutes=10,realStartUtc=2026-11-25T21:26:00.000Z
+TICK,run,utc,trace_minute,pods_total,pods_ready,desired,mode,load_now,forecast_at_h,horizon_s,reason
+TICK,smoke_fast_P,21:26:15,1995-08-31T07:00,2,2,2,predictive,54,54.2,21.4,"forecast"
+TICK,smoke_fast_P,21:26:30,1995-08-31T07:00,2,2,2,predictive,54,54.2,21.4,"forecast"
+TICK,smoke_fast_P,21:26:45,1995-08-31T07:00,2,2,2,predictive,54,54.2,21.4,"forecast"
+PROGRESS,1995-08-31T07:00,planned=45,done=44,ok=44,slow=0,failed=0,inFlight=1
+TICK,smoke_fast_P,21:27:00,1995-08-31T07:01,2,2,2,predictive,54,54.2,21.4,"forecast"
+TICK,smoke_fast_P,21:27:15,1995-08-31T07:01,2,2,2,predictive,45.5,50.2,21.4,"forecast"
+TICK,smoke_fast_P,21:27:30,1995-08-31T07:01,2,2,2,predictive,45.5,50.2,21.4,"forecast"
+TICK,smoke_fast_P,21:27:45,1995-08-31T07:01,2,2,2,predictive,45.5,50.2,21.4,"forecast"
+PROGRESS,1995-08-31T07:01,planned=71,done=68,ok=60,slow=8,failed=0,inFlight=3
+TICK,smoke_fast_P,21:28:00,1995-08-31T07:02,2,2,2,predictive,45.5,50.2,21.4,"forecast"
+TICK,smoke_fast_P,21:28:15,1995-08-31T07:02,2,2,2,predictive,69.2,55.5,21.4,"G1: load now above forecast"
+TICK,smoke_fast_P,21:28:30,1995-08-31T07:02,2,2,2,predictive,69.2,55.5,21.4,"G1: load now above forecast"
+TICK,smoke_fast_P,21:28:45,1995-08-31T07:02,2,2,2,predictive,69.2,55.5,21.4,"G1: load now above forecast"
+PROGRESS,1995-08-31T07:02,planned=63,done=62,ok=62,slow=0,failed=0,inFlight=1
+TICK,smoke_fast_P,21:29:00,1995-08-31T07:03,2,2,2,predictive,69.2,55.5,21.4,"G1: load now above forecast"
+TICK,smoke_fast_P,21:29:15,1995-08-31T07:03,2,2,2,predictive,63.9,56.5,21.4,"G1: load now above forecast"
+TICK,smoke_fast_P,21:29:30,1995-08-31T07:03,2,2,2,predictive,63.9,56.5,21.4,"G1: load now above forecast"
+TICK,smoke_fast_P,21:29:45,1995-08-31T07:03,2,2,2,predictive,63.9,56.5,21.4,"G1: load now above forecast"
+PROGRESS,1995-08-31T07:03,planned=103,done=91,ok=55,slow=31,failed=5,inFlight=12
+TICK,smoke_fast_P,21:30:00,1995-08-31T07:04,2,2,2,predictive,63.9,56.5,21.4,"G1: load now above forecast"
+TICK,smoke_fast_P,21:30:15,1995-08-31T07:04,2,2,3,predictive,91.8,63.7,21.4,"G1: load now above forecast"
+TICK,smoke_fast_P,21:30:30,1995-08-31T07:04,3,2,3,predictive,91.8,63.7,21.4,"G1: load now above forecast"
+TICK,smoke_fast_P,21:30:45,1995-08-31T07:04,3,3,3,predictive,91.8,63.7,21.4,"G1: load now above forecast"
+PROGRESS,1995-08-31T07:04,planned=49,done=48,ok=43,slow=3,failed=2,inFlight=1
+TICK,smoke_fast_P,21:31:00,1995-08-31T07:05,3,3,3,predictive,91.8,63.7,21.2,"G1: load now above forecast"
+TICK,smoke_fast_P,21:31:15,1995-08-31T07:05,3,3,3,predictive,91.8,63.7,21.2,"G1: load now above forecast"
+TICK,smoke_fast_P,21:31:30,1995-08-31T07:05,3,3,2,predictive,67.8,61.5,21.2,"G1: load now above forecast"
+TICK,smoke_fast_P,21:31:45,1995-08-31T07:05,3,3,2,predictive,67.8,61.5,21.2,"G1: load now above forecast"
+PROGRESS,1995-08-31T07:05,planned=65,done=64,ok=64,slow=0,failed=0,inFlight=1
+TICK,smoke_fast_P,21:32:00,1995-08-31T07:06,3,3,2,predictive,67.8,61.5,21.2,"G1: load now above forecast"
+TICK,smoke_fast_P,21:32:15,1995-08-31T07:06,3,3,2,predictive,67.8,61.5,21.2,"G1: load now above forecast"
+TICK,smoke_fast_P,21:32:30,1995-08-31T07:06,3,3,2,predictive,61.2,59.1,21.2,"G1: load now above forecast"
+TICK,smoke_fast_P,21:32:45,1995-08-31T07:06,3,3,2,predictive,61.2,59.1,21.2,"G1: load now above forecast"
+PROGRESS,1995-08-31T07:06,planned=59,done=58,ok=58,slow=0,failed=0,inFlight=1
+TICK,smoke_fast_P,21:33:00,1995-08-31T07:07,3,3,2,predictive,61.2,59.1,21.2,"G1: load now above forecast"
+TICK,smoke_fast_P,21:33:15,1995-08-31T07:07,3,3,2,predictive,61.2,59.1,21.2,"G1: load now above forecast"
+TICK,smoke_fast_P,21:33:30,1995-08-31T07:07,3,3,2,predictive,57.2,57.2,21.2,"G1: load now above forecast"
+TICK,smoke_fast_P,21:33:45,1995-08-31T07:07,3,3,2,predictive,57.2,57.2,21.2,"G1: load now above forecast"
+PROGRESS,1995-08-31T07:07,planned=64,done=63,ok=63,slow=0,failed=0,inFlight=1
+TICK,smoke_fast_P,21:34:00,1995-08-31T07:08,3,3,2,predictive,57.2,57.2,21.2,"G1: load now above forecast"
+TICK,smoke_fast_P,21:34:15,1995-08-31T07:08,3,3,2,predictive,57.2,57.2,21.2,"G1: load now above forecast"
+TICK,smoke_fast_P,21:34:30,1995-08-31T07:08,3,3,2,predictive,63.8,58.6,21.2,"G1: load now above forecast"
+TICK,smoke_fast_P,21:34:45,1995-08-31T07:08,3,3,2,predictive,63.8,58.6,21.2,"G1: load now above forecast"
+PROGRESS,1995-08-31T07:08,planned=60,done=59,ok=59,slow=0,failed=0,inFlight=1
+TICK,smoke_fast_P,21:35:00,1995-08-31T07:09,3,3,2,predictive,63.8,58.6,21.2,"G1: load now above forecast"
+TICK,smoke_fast_P,21:35:15,1995-08-31T07:09,3,3,2,predictive,63.8,58.6,21.2,"G1: load now above forecast"
+TICK,smoke_fast_P,21:35:30,1995-08-31T07:09,3,3,2,predictive,63.9,59.3,21.2,"G1: load now above forecast"
+TICK,smoke_fast_P,21:35:45,1995-08-31T07:09,3,3,2,predictive,63.9,59.3,21.2,"G1: load now above forecast"
+TICK,smoke_fast_P,21:36:01,1995-08-31T07:10,3,3,2,predictive,63.9,59.3,21.2,"G1: load now above forecast"
+MIN,run,trace_minute,planned,sent,ok,slow,failed,p95_ms
+MIN,smoke_fast_P,1995-08-31T07:00,45,45,45,0,0,1080
+MIN,smoke_fast_P,1995-08-31T07:01,71,71,62,9,0,2753
+MIN,smoke_fast_P,1995-08-31T07:02,63,63,63,0,0,980
+MIN,smoke_fast_P,1995-08-31T07:03,103,103,57,31,15,10048
+MIN,smoke_fast_P,1995-08-31T07:04,49,49,44,3,2,9794
+MIN,smoke_fast_P,1995-08-31T07:05,65,65,65,0,0,1067
+MIN,smoke_fast_P,1995-08-31T07:06,59,59,59,0,0,1090
+MIN,smoke_fast_P,1995-08-31T07:07,64,64,64,0,0,977
+MIN,smoke_fast_P,1995-08-31T07:08,60,60,60,0,0,907
+MIN,smoke_fast_P,1995-08-31T07:09,92,92,84,8,0,4779
+TOTAL,smoke_fast_P,sent=671,ok=603,slow=51,failed=17,slo_ok_pct=89.87,violation_pct=10.13,p95_ms=3744

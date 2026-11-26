@@ -1,0 +1,6 @@
+fast_R 
+fast_P 
+fast_P0 
+slow_P0 
+slow_P {"capacityPerPod":40.0,"minReplicas":1,"maxReplicas":10,"maxStep":4,"g1Enabled":true,"predictive":true,"forecastTimeoutMs":500,"maxRecentSmape":70.0}
+slow_R {"capacityPerPod":40.0,"minReplicas":1,"maxReplicas":10,"maxStep":4,"g1Enabled":true,"predictive":false,"forecastTimeoutMs":500,"maxRecentSmape":70.0}

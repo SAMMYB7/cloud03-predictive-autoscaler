@@ -1,0 +1,51 @@
+nohup: ignoring input
+2026-11-25T21:13:31Z O4 start: trace 1995-08-31T07:00, 10 min per run, commit 60e8aa9
+lag-test-java cloud03-worker:2.1
+predictive-scaler predictive-scaler:0.5.0
+2026-11-25T21:14:04Z == condition fast: WARMUP_SECONDS=0
+2026-11-25T21:18:43Z    horizon: 20 samples, median 21.3615 s, enough True
+2026-11-25T21:19:43Z -- run smoke_fast_P: mode=predictive g1=true
+replay smoke_fast_P started: trace 1995-08-31T07:00 for 10 min
+job.batch/replay condition met
+START,smoke_fast_P,trace=1995-08-31T07:00,minutes=10,realStartUtc=2026-11-25T21:26:00.000Z
+TOTAL,smoke_fast_P,sent=671,ok=603,slow=51,failed=17,slo_ok_pct=89.87,violation_pct=10.13,p95_ms=3744
+2026-11-25T21:36:14Z SMOKE done
+SMOKE OK, starting full O4
+2026-11-25T21:36:14Z O4 start: trace 1995-08-31T07:00, 120 min per run, commit 60e8aa9
+lag-test-java cloud03-worker:2.1
+predictive-scaler predictive-scaler:0.5.0
+2026-11-25T21:36:35Z == condition fast: WARMUP_SECONDS=0
+2026-11-25T21:40:16Z    horizon: 20 samples, median 19.664 s, enough True
+2026-11-25T21:41:17Z -- run fast_R: mode=reactive g1=true
+replay fast_R started: trace 1995-08-31T07:00 for 120 min
+job.batch/replay condition met
+START,fast_R,trace=1995-08-31T07:00,minutes=120,realStartUtc=2026-11-25T21:48:00.000Z
+TOTAL,fast_R,sent=9397,ok=8808,slow=493,failed=96,slo_ok_pct=93.73,violation_pct=6.27,p95_ms=2204
+2026-11-25T23:48:15Z -- run fast_P: mode=predictive g1=true
+replay fast_P started: trace 1995-08-31T07:00 for 120 min
+job.batch/replay condition met
+START,fast_P,trace=1995-08-31T07:00,minutes=120,realStartUtc=2026-11-25T23:55:00.000Z
+TOTAL,fast_P,sent=9397,ok=8635,slow=657,failed=105,slo_ok_pct=91.89,violation_pct=8.11,p95_ms=2614
+2026-11-26T01:55:16Z -- run fast_P0: mode=predictive g1=false
+replay fast_P0 started: trace 1995-08-31T07:00 for 120 min
+job.batch/replay condition met
+START,fast_P0,trace=1995-08-31T07:00,minutes=120,realStartUtc=2026-11-26T02:02:00.000Z
+TOTAL,fast_P0,sent=9397,ok=5272,slow=403,failed=3722,slo_ok_pct=56.10,violation_pct=43.90,p95_ms=10143
+2026-11-26T04:02:15Z == condition slow: WARMUP_SECONDS=70
+2026-11-26T04:16:39Z    horizon: 20 samples, median 93.185 s, enough True
+2026-11-26T04:17:40Z -- run slow_P0: mode=predictive g1=false
+replay slow_P0 started: trace 1995-08-31T07:00 for 120 min
+job.batch/replay condition met
+START,slow_P0,trace=1995-08-31T07:00,minutes=120,realStartUtc=2026-11-26T04:24:00.000Z
+TOTAL,slow_P0,sent=9397,ok=5343,slow=1130,failed=2924,slo_ok_pct=56.86,violation_pct=43.14,p95_ms=10616
+2026-11-26T06:24:17Z -- run slow_P: mode=predictive g1=true
+replay slow_P started: trace 1995-08-31T07:00 for 120 min
+job.batch/replay condition met
+START,slow_P,trace=1995-08-31T07:00,minutes=120,realStartUtc=2026-11-26T06:31:00.000Z
+TOTAL,slow_P,sent=9397,ok=7761,slow=1443,failed=193,slo_ok_pct=82.59,violation_pct=17.41,p95_ms=4405
+2026-11-26T08:31:17Z -- run slow_R: mode=reactive g1=true
+replay slow_R started: trace 1995-08-31T07:00 for 120 min
+job.batch/replay condition met
+START,slow_R,trace=1995-08-31T07:00,minutes=120,realStartUtc=2026-11-26T08:38:00.000Z
+TOTAL,slow_R,sent=9397,ok=7781,slow=1300,failed=316,slo_ok_pct=82.80,violation_pct=17.20,p95_ms=5553
+2026-11-26T10:38:24Z O4 complete

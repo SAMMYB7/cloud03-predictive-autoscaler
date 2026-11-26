@@ -1,0 +1,7 @@
+2026-11-25T21:13:31Z O4 start: trace 1995-08-31T07:00, 10 min per run, commit 60e8aa9
+lag-test-java cloud03-worker:2.1
+predictive-scaler predictive-scaler:0.5.0
+2026-11-25T21:14:04Z == condition fast: WARMUP_SECONDS=0
+2026-11-25T21:18:43Z    horizon: 20 samples, median 21.3615 s, enough True
+2026-11-25T21:19:43Z -- run smoke_fast_P: mode=predictive g1=true
+2026-11-25T21:36:14Z SMOKE done

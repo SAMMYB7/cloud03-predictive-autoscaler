@@ -1,0 +1,14 @@
+2026-11-25T21:36:14Z O4 start: trace 1995-08-31T07:00, 120 min per run, commit 60e8aa9
+lag-test-java cloud03-worker:2.1
+predictive-scaler predictive-scaler:0.5.0
+2026-11-25T21:36:35Z == condition fast: WARMUP_SECONDS=0
+2026-11-25T21:40:16Z    horizon: 20 samples, median 19.664 s, enough True
+2026-11-25T21:41:17Z -- run fast_R: mode=reactive g1=true
+2026-11-25T23:48:15Z -- run fast_P: mode=predictive g1=true
+2026-11-26T01:55:16Z -- run fast_P0: mode=predictive g1=false
+2026-11-26T04:02:15Z == condition slow: WARMUP_SECONDS=70
+2026-11-26T04:16:39Z    horizon: 20 samples, median 93.185 s, enough True
+2026-11-26T04:17:40Z -- run slow_P0: mode=predictive g1=false
+2026-11-26T06:24:17Z -- run slow_P: mode=predictive g1=true
+2026-11-26T08:31:17Z -- run slow_R: mode=reactive g1=true
+2026-11-26T10:38:24Z O4 complete
