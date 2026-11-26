@@ -1,0 +1,4 @@
+run,sent,ok,slow,failed,violation_pct,p95_ms,pod_minutes,avg_pods,max_pods,scale_ups,scale_downs,predictive_pct,g1_pct,needed_pod_minutes,minutes,worst_minute
+burst_P,5298,1140,508,3650,78.48,11314,192.5,4.45,10,12,10,100.0,51.4,150,45,1995-08-31T08:27
+burst_P0,5298,1013,391,3894,80.88,11382,139.5,3.23,4,4,3,100.0,0.0,150,45,1995-08-31T08:27
+burst_R,5298,2280,1148,1870,56.96,11422,198.2,4.61,6,12,17,0.0,0.0,150,45,1995-08-31T08:21

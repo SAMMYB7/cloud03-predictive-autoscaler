@@ -1,0 +1,267 @@
+PREROLL,burst_P,360s
+START,burst_P,trace=1995-08-31T08:00,minutes=45,realStartUtc=2026-11-26T13:20:00.000Z
+TICK,run,utc,trace_minute,pods_total,pods_ready,desired,mode,load_now,forecast_at_h,horizon_s,reason
+TICK,burst_P,13:20:16,1995-08-31T08:00,3,3,3,predictive,95,84.9,94.2,"G1: load now above forecast"
+TICK,burst_P,13:20:32,1995-08-31T08:00,3,3,3,predictive,95,84.9,94.2,"G1: load now above forecast"
+TICK,burst_P,13:20:47,1995-08-31T08:00,3,3,3,predictive,95,84.9,94.2,"G1: load now above forecast"
+PROGRESS,1995-08-31T08:00,planned=78,done=77,ok=72,slow=5,failed=0,inFlight=1
+TICK,burst_P,13:21:03,1995-08-31T08:01,3,3,3,predictive,95,84.9,94.2,"G1: load now above forecast"
+TICK,burst_P,13:21:18,1995-08-31T08:01,3,3,3,predictive,75.9,81.6,94.2,"forecast"
+TICK,burst_P,13:21:35,1995-08-31T08:01,3,3,3,predictive,75.9,81.6,94.2,"forecast"
+TICK,burst_P,13:21:50,1995-08-31T08:01,3,3,3,predictive,75.9,81.6,94.2,"forecast"
+PROGRESS,1995-08-31T08:01,planned=66,done=65,ok=62,slow=3,failed=0,inFlight=1
+TICK,burst_P,13:22:06,1995-08-31T08:02,3,3,3,predictive,75.9,81.6,94.2,"forecast"
+TICK,burst_P,13:22:21,1995-08-31T08:02,3,3,2,predictive,63.2,76.6,94.2,"forecast"
+TICK,burst_P,13:22:37,1995-08-31T08:02,3,3,2,predictive,63.2,76.6,94.2,"forecast"
+TICK,burst_P,13:22:52,1995-08-31T08:02,3,3,2,predictive,63.2,76.6,94.2,"forecast"
+PROGRESS,1995-08-31T08:02,planned=55,done=54,ok=51,slow=3,failed=0,inFlight=1
+TICK,burst_P,13:23:09,1995-08-31T08:03,3,3,2,predictive,63.2,76.6,94.2,"forecast"
+TICK,burst_P,13:23:24,1995-08-31T08:03,3,3,2,predictive,56.4,72.2,94.2,"forecast"
+TICK,burst_P,13:23:40,1995-08-31T08:03,3,3,2,predictive,56.4,72.2,94.2,"forecast"
+TICK,burst_P,13:23:55,1995-08-31T08:03,3,3,2,predictive,56.4,72.2,94.2,"forecast"
+PROGRESS,1995-08-31T08:03,planned=53,done=52,ok=51,slow=1,failed=0,inFlight=1
+TICK,burst_P,13:24:11,1995-08-31T08:04,3,3,2,predictive,56.4,72.2,94.2,"forecast"
+TICK,burst_P,13:24:26,1995-08-31T08:04,3,3,2,predictive,47.2,67,94.2,"forecast"
+TICK,burst_P,13:24:42,1995-08-31T08:04,3,3,2,predictive,47.2,67,94.2,"forecast"
+TICK,burst_P,13:24:57,1995-08-31T08:04,3,3,2,predictive,47.2,67,94.2,"forecast"
+PROGRESS,1995-08-31T08:04,planned=68,done=67,ok=63,slow=4,failed=0,inFlight=1
+TICK,burst_P,13:25:14,1995-08-31T08:05,3,3,2,predictive,65.9,70.6,94.2,"forecast"
+TICK,burst_P,13:25:29,1995-08-31T08:05,3,3,2,predictive,65.9,70.6,94.2,"forecast"
+TICK,burst_P,13:25:45,1995-08-31T08:05,3,3,2,predictive,65.9,70.6,94.2,"forecast"
+TICK,burst_P,13:26:00,1995-08-31T08:06,3,3,2,predictive,65.9,70.6,94.2,"forecast"
+PROGRESS,1995-08-31T08:05,planned=198,done=165,ok=0,slow=18,failed=147,inFlight=33
+TICK,burst_P,13:26:16,1995-08-31T08:06,3,3,2,predictive,74.4,74.1,94.2,"G1: load now above forecast"
+TICK,burst_P,13:26:31,1995-08-31T08:06,3,3,2,predictive,74.4,74.1,94.2,"G1: load now above forecast"
+TICK,burst_P,13:26:48,1995-08-31T08:06,3,3,2,predictive,74.4,74.1,94.2,"G1: load now above forecast"
+PROGRESS,1995-08-31T08:06,planned=145,done=121,ok=0,slow=0,failed=121,inFlight=24
+TICK,burst_P,13:27:03,1995-08-31T08:07,3,3,2,predictive,74.4,74.1,94.2,"G1: load now above forecast"
+TICK,burst_P,13:27:19,1995-08-31T08:07,2,2,2,predictive,59.3,71.1,94.2,"forecast"
+TICK,burst_P,13:27:34,1995-08-31T08:07,2,2,2,predictive,59.3,71.1,94.2,"forecast"
+TICK,burst_P,13:27:50,1995-08-31T08:07,2,2,2,predictive,59.3,71.1,94.2,"forecast"
+PROGRESS,1995-08-31T08:07,planned=66,done=55,ok=0,slow=0,failed=55,inFlight=11
+TICK,burst_P,13:28:05,1995-08-31T08:08,2,2,2,predictive,59.3,71.1,94.2,"forecast"
+TICK,burst_P,13:28:21,1995-08-31T08:08,2,2,2,predictive,73,73.5,94.2,"forecast"
+TICK,burst_P,13:28:36,1995-08-31T08:08,2,2,2,predictive,73,73.5,94.2,"forecast"
+TICK,burst_P,13:28:53,1995-08-31T08:08,2,2,2,predictive,73,73.5,94.2,"forecast"
+PROGRESS,1995-08-31T08:08,planned=75,done=62,ok=0,slow=0,failed=62,inFlight=13
+TICK,burst_P,13:29:08,1995-08-31T08:09,2,2,2,predictive,73,73.5,94.2,"forecast"
+TICK,burst_P,13:29:24,1995-08-31T08:09,2,2,3,predictive,81.7,76.6,94.2,"G1: load now above forecast"
+TICK,burst_P,13:29:39,1995-08-31T08:09,3,2,3,predictive,81.7,76.6,94.2,"G1: load now above forecast"
+TICK,burst_P,13:29:55,1995-08-31T08:09,3,2,3,predictive,81.7,76.6,94.2,"G1: load now above forecast"
+PROGRESS,1995-08-31T08:09,planned=72,done=60,ok=0,slow=0,failed=60,inFlight=12
+TICK,burst_P,13:30:10,1995-08-31T08:10,3,2,3,predictive,81.7,76.6,94.2,"G1: load now above forecast"
+TICK,burst_P,13:30:27,1995-08-31T08:10,3,2,2,predictive,79.2,77.2,94.2,"G1: load now above forecast"
+TICK,burst_P,13:30:42,1995-08-31T08:10,3,2,2,predictive,79.2,77.2,94.2,"G1: load now above forecast"
+TICK,burst_P,13:30:58,1995-08-31T08:10,3,3,2,predictive,79.2,77.2,94.2,"G1: load now above forecast"
+PROGRESS,1995-08-31T08:10,planned=100,done=83,ok=0,slow=0,failed=83,inFlight=17
+TICK,burst_P,13:31:13,1995-08-31T08:11,3,3,2,predictive,65,73.7,94.3,"forecast"
+TICK,burst_P,13:31:29,1995-08-31T08:11,3,2,2,predictive,65,73.7,94.3,"forecast"
+TICK,burst_P,13:31:44,1995-08-31T08:11,3,3,2,predictive,65,73.7,94.3,"forecast"
+TICK,burst_P,13:32:01,1995-08-31T08:12,3,3,2,predictive,65,73.7,94.3,"forecast"
+PROGRESS,1995-08-31T08:11,planned=119,done=99,ok=5,slow=11,failed=83,inFlight=20
+TICK,burst_P,13:32:16,1995-08-31T08:12,3,3,2,predictive,64.7,72.1,94.3,"forecast"
+TICK,burst_P,13:32:32,1995-08-31T08:12,3,3,2,predictive,64.7,72.1,94.3,"forecast"
+TICK,burst_P,13:32:47,1995-08-31T08:12,3,2,2,predictive,64.7,72.1,94.3,"forecast"
+PROGRESS,1995-08-31T08:12,planned=195,done=162,ok=0,slow=0,failed=162,inFlight=33
+TICK,burst_P,13:33:03,1995-08-31T08:13,3,3,2,predictive,64.7,72.1,94.3,"forecast"
+TICK,burst_P,13:33:18,1995-08-31T08:13,3,3,2,predictive,63.5,71,94.3,"forecast"
+TICK,burst_P,13:33:34,1995-08-31T08:13,3,3,2,predictive,63.5,71,94.3,"forecast"
+TICK,burst_P,13:33:49,1995-08-31T08:13,3,3,2,predictive,63.5,71,94.3,"forecast"
+PROGRESS,1995-08-31T08:13,planned=183,done=152,ok=0,slow=0,failed=152,inFlight=31
+TICK,burst_P,13:34:06,1995-08-31T08:14,3,2,2,predictive,63.5,71,94.3,"forecast"
+TICK,burst_P,13:34:21,1995-08-31T08:14,3,3,2,predictive,64.8,70.8,94.3,"forecast"
+TICK,burst_P,13:34:37,1995-08-31T08:14,3,3,2,predictive,64.8,70.8,94.3,"forecast"
+TICK,burst_P,13:34:52,1995-08-31T08:14,3,3,2,predictive,64.8,70.8,94.3,"forecast"
+PROGRESS,1995-08-31T08:14,planned=91,done=76,ok=0,slow=0,failed=76,inFlight=15
+TICK,burst_P,13:35:08,1995-08-31T08:15,3,2,2,predictive,64.8,70.8,94.3,"forecast"
+TICK,burst_P,13:35:23,1995-08-31T08:15,2,2,2,predictive,68.3,71.5,94.3,"forecast"
+TICK,burst_P,13:35:40,1995-08-31T08:15,2,2,2,predictive,68.3,71.5,94.3,"forecast"
+TICK,burst_P,13:35:55,1995-08-31T08:15,2,2,2,predictive,68.3,71.5,94.3,"forecast"
+PROGRESS,1995-08-31T08:15,planned=76,done=63,ok=0,slow=0,failed=63,inFlight=13
+TICK,burst_P,13:36:11,1995-08-31T08:16,2,2,2,predictive,68.3,71.5,94.3,"forecast"
+TICK,burst_P,13:36:26,1995-08-31T08:16,2,2,2,predictive,71.9,72.6,94.3,"forecast"
+TICK,burst_P,13:36:42,1995-08-31T08:16,2,2,2,predictive,71.9,72.6,94.3,"forecast"
+TICK,burst_P,13:36:57,1995-08-31T08:16,2,2,2,predictive,71.9,72.6,94.3,"forecast"
+PROGRESS,1995-08-31T08:16,planned=75,done=62,ok=0,slow=0,failed=62,inFlight=13
+TICK,burst_P,13:37:13,1995-08-31T08:17,2,2,3,predictive,103.9,80.1,94.3,"G1: load now above forecast"
+TICK,burst_P,13:37:28,1995-08-31T08:17,3,2,3,predictive,103.9,80.1,94.3,"G1: load now above forecast"
+TICK,burst_P,13:37:45,1995-08-31T08:17,3,2,3,predictive,103.9,80.1,94.3,"G1: load now above forecast"
+TICK,burst_P,13:38:00,1995-08-31T08:18,3,2,3,predictive,103.9,80.1,94.3,"G1: load now above forecast"
+PROGRESS,1995-08-31T08:17,planned=55,done=46,ok=0,slow=0,failed=46,inFlight=9
+TICK,burst_P,13:38:16,1995-08-31T08:18,3,2,3,predictive,103.9,80.1,94.3,"G1: load now above forecast"
+TICK,burst_P,13:38:31,1995-08-31T08:18,3,2,3,predictive,99.6,82.8,94.3,"G1: load now above forecast"
+TICK,burst_P,13:38:47,1995-08-31T08:18,3,2,3,predictive,99.6,82.8,94.3,"G1: load now above forecast"
+PROGRESS,1995-08-31T08:18,planned=90,done=80,ok=7,slow=0,failed=73,inFlight=10
+TICK,burst_P,13:39:02,1995-08-31T08:19,3,3,3,predictive,99.6,82.8,94.3,"G1: load now above forecast"
+TICK,burst_P,13:39:19,1995-08-31T08:19,3,3,3,predictive,99.6,82.8,94.3,"G1: load now above forecast"
+TICK,burst_P,13:39:34,1995-08-31T08:19,3,3,2,predictive,75.6,78.8,94.3,"forecast"
+TICK,burst_P,13:39:50,1995-08-31T08:19,3,3,2,predictive,75.6,78.8,94.3,"forecast"
+PROGRESS,1995-08-31T08:19,planned=66,done=57,ok=16,slow=0,failed=41,inFlight=9
+TICK,burst_P,13:40:05,1995-08-31T08:20,3,3,2,predictive,75.6,78.8,94.3,"forecast"
+TICK,burst_P,13:40:21,1995-08-31T08:20,3,3,2,predictive,75.6,78.8,94.3,"forecast"
+TICK,burst_P,13:40:36,1995-08-31T08:20,3,3,3,predictive,116.1,86.2,94.3,"G1: load now above forecast"
+TICK,burst_P,13:40:53,1995-08-31T08:20,3,3,3,predictive,116.1,86.2,94.3,"G1: load now above forecast"
+PROGRESS,1995-08-31T08:20,planned=240,done=200,ok=0,slow=2,failed=198,inFlight=40
+TICK,burst_P,13:41:08,1995-08-31T08:21,3,2,3,predictive,116.1,86.2,94.3,"G1: load now above forecast"
+TICK,burst_P,13:41:24,1995-08-31T08:21,3,3,3,predictive,116.1,86.2,94.3,"G1: load now above forecast"
+TICK,burst_P,13:41:39,1995-08-31T08:21,3,3,3,predictive,98.6,86.4,94.3,"G1: load now above forecast"
+TICK,burst_P,13:41:55,1995-08-31T08:21,3,2,3,predictive,98.6,86.4,94.3,"G1: load now above forecast"
+PROGRESS,1995-08-31T08:21,planned=265,done=221,ok=0,slow=0,failed=221,inFlight=44
+TICK,burst_P,13:42:10,1995-08-31T08:22,3,2,3,predictive,98.6,86.4,94.3,"G1: load now above forecast"
+TICK,burst_P,13:42:27,1995-08-31T08:22,3,3,3,predictive,98.6,86.4,94.3,"G1: load now above forecast"
+TICK,burst_P,13:42:42,1995-08-31T08:22,3,2,2,predictive,69.3,79.6,94.3,"forecast"
+TICK,burst_P,13:42:58,1995-08-31T08:22,3,1,2,predictive,69.3,79.6,94.3,"forecast"
+PROGRESS,1995-08-31T08:22,planned=103,done=90,ok=0,slow=0,failed=90,inFlight=13
+TICK,burst_P,13:43:13,1995-08-31T08:23,3,1,2,predictive,69.3,79.6,94.3,"forecast"
+TICK,burst_P,13:43:29,1995-08-31T08:23,3,1,2,predictive,42.1,67.6,94.3,"forecast"
+TICK,burst_P,13:43:44,1995-08-31T08:23,3,0,2,predictive,42.1,67.6,94.3,"forecast"
+TICK,burst_P,13:44:00,1995-08-31T08:24,3,2,2,predictive,42.1,67.6,94.3,"forecast"
+PROGRESS,1995-08-31T08:23,planned=100,done=85,ok=0,slow=0,failed=85,inFlight=15
+TICK,burst_P,13:44:15,1995-08-31T08:24,3,0,2,predictive,42.1,67.6,94.3,"forecast"
+TICK,burst_P,13:44:32,1995-08-31T08:24,3,1,2,predictive,76.5,73.5,94.3,"G1: load now above forecast"
+TICK,burst_P,13:44:47,1995-08-31T08:24,3,3,2,predictive,76.5,73.5,94.3,"G1: load now above forecast"
+PROGRESS,1995-08-31T08:24,planned=108,done=90,ok=0,slow=0,failed=90,inFlight=18
+TICK,burst_P,13:45:03,1995-08-31T08:25,3,2,2,predictive,76.5,73.5,94.3,"G1: load now above forecast"
+TICK,burst_P,13:45:18,1995-08-31T08:25,3,2,2,predictive,76.5,73.5,94.3,"G1: load now above forecast"
+TICK,burst_P,13:45:34,1995-08-31T08:25,3,1,3,predictive,115.3,84.1,94.3,"G1: load now above forecast"
+TICK,burst_P,13:45:49,1995-08-31T08:25,3,1,3,predictive,115.3,84.1,94.3,"G1: load now above forecast"
+PROGRESS,1995-08-31T08:25,planned=100,done=86,ok=0,slow=0,failed=86,inFlight=14
+TICK,burst_P,13:46:06,1995-08-31T08:26,3,3,3,predictive,115.3,84.1,94.3,"G1: load now above forecast"
+TICK,burst_P,13:46:21,1995-08-31T08:26,3,2,3,predictive,115.3,84.1,94.3,"G1: load now above forecast"
+TICK,burst_P,13:46:37,1995-08-31T08:26,4,3,4,predictive,147.4,94.6,94.3,"G1: load now above forecast"
+TICK,burst_P,13:46:52,1995-08-31T08:26,4,2,4,predictive,147.4,94.6,94.3,"G1: load now above forecast"
+PROGRESS,1995-08-31T08:26,planned=66,done=55,ok=0,slow=0,failed=55,inFlight=11
+TICK,burst_P,13:47:08,1995-08-31T08:27,4,2,4,predictive,147.4,94.6,94.3,"G1: load now above forecast"
+TICK,burst_P,13:47:23,1995-08-31T08:27,4,2,4,predictive,147.4,94.6,94.3,"G1: load now above forecast"
+TICK,burst_P,13:47:40,1995-08-31T08:27,5,3,5,predictive,194.1,107.4,94.3,"G1: load now above forecast"
+TICK,burst_P,13:47:55,1995-08-31T08:27,5,2,5,predictive,194.1,107.4,94.3,"G1: load now above forecast"
+PROGRESS,1995-08-31T08:27,planned=270,done=225,ok=0,slow=0,failed=225,inFlight=45
+TICK,burst_P,13:48:11,1995-08-31T08:28,5,3,5,predictive,194.1,107.4,94.3,"G1: load now above forecast"
+TICK,burst_P,13:48:26,1995-08-31T08:28,5,4,5,predictive,194.1,107.3,94.5,"G1: load now above forecast"
+TICK,burst_P,13:48:42,1995-08-31T08:28,5,4,3,predictive,108.2,100.7,94.5,"G1: load now above forecast"
+TICK,burst_P,13:48:57,1995-08-31T08:28,5,2,3,predictive,108.2,100.7,94.5,"G1: load now above forecast"
+PROGRESS,1995-08-31T08:28,planned=258,done=215,ok=0,slow=0,failed=215,inFlight=43
+TICK,burst_P,13:49:14,1995-08-31T08:29,5,2,3,predictive,108.2,100.7,94.5,"G1: load now above forecast"
+TICK,burst_P,13:49:29,1995-08-31T08:29,5,3,3,predictive,66.6,87.2,94.7,"forecast"
+TICK,burst_P,13:49:45,1995-08-31T08:29,5,4,3,predictive,66.6,87.2,94.7,"forecast"
+TICK,burst_P,13:50:00,1995-08-31T08:30,5,5,3,predictive,66.6,87.2,94.7,"forecast"
+PROGRESS,1995-08-31T08:29,planned=77,done=64,ok=0,slow=0,failed=64,inFlight=13
+TICK,burst_P,13:50:16,1995-08-31T08:30,5,4,3,predictive,66.6,87.2,94.7,"forecast"
+TICK,burst_P,13:50:31,1995-08-31T08:30,5,4,3,predictive,91.1,89.1,94.7,"G1: load now above forecast"
+TICK,burst_P,13:50:47,1995-08-31T08:30,5,5,3,predictive,91.1,89.1,94.7,"G1: load now above forecast"
+PROGRESS,1995-08-31T08:30,planned=89,done=78,ok=11,slow=11,failed=56,inFlight=11
+TICK,burst_P,13:51:02,1995-08-31T08:31,5,3,3,predictive,91.1,89.1,94.7,"G1: load now above forecast"
+TICK,burst_P,13:51:19,1995-08-31T08:31,5,5,3,predictive,91.1,89.1,94.7,"G1: load now above forecast"
+TICK,burst_P,13:51:34,1995-08-31T08:31,5,4,3,predictive,86.9,88.7,94.7,"forecast"
+TICK,burst_P,13:51:50,1995-08-31T08:31,5,4,3,predictive,86.9,88.7,94.7,"forecast"
+PROGRESS,1995-08-31T08:31,planned=98,done=87,ok=13,slow=8,failed=66,inFlight=11
+TICK,burst_P,13:52:05,1995-08-31T08:32,5,5,3,predictive,86.9,88.7,94.7,"forecast"
+TICK,burst_P,13:52:21,1995-08-31T08:32,5,5,3,predictive,86.9,88.7,94.7,"forecast"
+TICK,burst_P,13:52:36,1995-08-31T08:32,5,5,5,predictive,177,106.2,94.7,"G1: load now above forecast"
+TICK,burst_P,13:52:53,1995-08-31T08:32,5,5,5,predictive,177,106.2,94.7,"G1: load now above forecast"
+PROGRESS,1995-08-31T08:32,planned=96,done=82,ok=13,slow=3,failed=66,inFlight=14
+TICK,burst_P,13:53:08,1995-08-31T08:33,5,5,5,predictive,177,106.2,94.7,"G1: load now above forecast"
+TICK,burst_P,13:53:24,1995-08-31T08:33,5,5,5,predictive,177,106.2,94.7,"G1: load now above forecast"
+TICK,burst_P,13:53:39,1995-08-31T08:33,9,5,9,predictive,390.1,137.5,94.7,"G1: load now above forecast; G3: 10 -> 9"
+TICK,burst_P,13:53:55,1995-08-31T08:33,10,5,10,predictive,390.1,137.5,94.7,"G1: load now above forecast"
+PROGRESS,1995-08-31T08:33,planned=92,done=80,ok=19,slow=2,failed=59,inFlight=12
+TICK,burst_P,13:54:10,1995-08-31T08:34,10,5,10,predictive,390.1,137.5,94.7,"G1: load now above forecast"
+TICK,burst_P,13:54:27,1995-08-31T08:34,10,5,10,predictive,390.1,137.5,94.7,"G1: load now above forecast"
+TICK,burst_P,13:54:42,1995-08-31T08:34,10,5,6,predictive,229.8,142.3,94.7,"G1: load now above forecast"
+TICK,burst_P,13:54:58,1995-08-31T08:34,10,5,6,predictive,229.8,142.3,94.7,"G1: load now above forecast"
+PROGRESS,1995-08-31T08:34,planned=71,done=69,ok=23,slow=19,failed=27,inFlight=2
+TICK,burst_P,13:55:13,1995-08-31T08:35,10,5,6,predictive,229.8,142.3,94.7,"G1: load now above forecast"
+TICK,burst_P,13:55:29,1995-08-31T08:35,10,9,7,predictive,243.2,150.9,94.9,"G1: load now above forecast"
+TICK,burst_P,13:55:44,1995-08-31T08:35,10,10,7,predictive,243.2,150.4,97.3,"G1: load now above forecast"
+TICK,burst_P,13:56:01,1995-08-31T08:36,10,10,7,predictive,243.2,150,99.1,"G1: load now above forecast"
+PROGRESS,1995-08-31T08:35,planned=207,done=201,ok=42,slow=123,failed=36,inFlight=6
+TICK,burst_P,13:56:16,1995-08-31T08:36,10,10,7,predictive,243.2,150,99.1,"G1: load now above forecast"
+TICK,burst_P,13:56:32,1995-08-31T08:36,10,10,5,predictive,178.6,147.6,99.1,"G1: load now above forecast"
+TICK,burst_P,13:56:47,1995-08-31T08:36,10,10,5,predictive,178.6,147.6,99.1,"G1: load now above forecast"
+PROGRESS,1995-08-31T08:36,planned=174,done=168,ok=110,slow=58,failed=0,inFlight=6
+TICK,burst_P,13:57:03,1995-08-31T08:37,10,10,5,predictive,178.6,147.6,99.1,"G1: load now above forecast"
+TICK,burst_P,13:57:18,1995-08-31T08:37,10,10,5,predictive,178.6,147.6,99.1,"G1: load now above forecast"
+TICK,burst_P,13:57:35,1995-08-31T08:37,10,10,5,predictive,170.9,147.8,99.1,"G1: load now above forecast"
+TICK,burst_P,13:57:50,1995-08-31T08:37,10,10,5,predictive,170.9,147.8,99.1,"G1: load now above forecast"
+PROGRESS,1995-08-31T08:37,planned=110,done=107,ok=98,slow=9,failed=0,inFlight=3
+TICK,burst_P,13:58:06,1995-08-31T08:38,10,10,5,predictive,170.9,147.8,99.1,"G1: load now above forecast"
+TICK,burst_P,13:58:21,1995-08-31T08:38,10,10,5,predictive,170.9,147.8,99.1,"G1: load now above forecast"
+TICK,burst_P,13:58:37,1995-08-31T08:38,10,10,4,predictive,113.8,135.4,99.1,"forecast"
+TICK,burst_P,13:58:52,1995-08-31T08:38,10,10,4,predictive,113.8,135.4,99.1,"forecast"
+PROGRESS,1995-08-31T08:38,planned=95,done=94,ok=91,slow=3,failed=0,inFlight=1
+TICK,burst_P,13:59:09,1995-08-31T08:39,10,10,4,predictive,113.8,135.4,99.1,"forecast"
+TICK,burst_P,13:59:24,1995-08-31T08:39,10,10,4,predictive,113.8,135.4,99.1,"forecast"
+TICK,burst_P,13:59:40,1995-08-31T08:39,7,7,4,predictive,96,125.2,99.1,"forecast"
+TICK,burst_P,13:59:55,1995-08-31T08:39,7,7,4,predictive,96,125.2,99.1,"forecast"
+PROGRESS,1995-08-31T08:39,planned=80,done=79,ok=74,slow=5,failed=0,inFlight=1
+TICK,burst_P,14:00:11,1995-08-31T08:40,7,7,4,predictive,96,125.2,99.1,"forecast"
+TICK,burst_P,14:00:26,1995-08-31T08:40,7,7,3,predictive,69.9,111,99.1,"forecast"
+TICK,burst_P,14:00:43,1995-08-31T08:40,7,7,3,predictive,69.9,111,99.1,"forecast"
+TICK,burst_P,14:00:58,1995-08-31T08:40,7,7,3,predictive,69.9,111,99.1,"forecast"
+PROGRESS,1995-08-31T08:40,planned=57,done=56,ok=52,slow=4,failed=0,inFlight=1
+TICK,burst_P,14:01:14,1995-08-31T08:41,7,7,3,predictive,69.9,111,99.1,"forecast"
+TICK,burst_P,14:01:29,1995-08-31T08:41,5,5,3,predictive,60.1,100.5,99.1,"forecast"
+TICK,burst_P,14:01:45,1995-08-31T08:41,5,5,3,predictive,60.1,100.5,99.1,"forecast"
+TICK,burst_P,14:02:00,1995-08-31T08:42,5,5,3,predictive,60.1,100.5,99.1,"forecast"
+PROGRESS,1995-08-31T08:41,planned=203,done=194,ok=105,slow=88,failed=1,inFlight=9
+TICK,burst_P,14:02:17,1995-08-31T08:42,5,5,3,predictive,60.1,100.5,99.1,"forecast"
+TICK,burst_P,14:02:32,1995-08-31T08:42,5,5,5,predictive,185.1,129.4,99.1,"G1: load now above forecast"
+TICK,burst_P,14:02:48,1995-08-31T08:42,5,5,5,predictive,185.1,129.4,99.1,"G1: load now above forecast"
+PROGRESS,1995-08-31T08:42,planned=234,done=198,ok=20,slow=81,failed=97,inFlight=36
+TICK,burst_P,14:03:03,1995-08-31T08:43,5,5,5,predictive,185.1,129.4,99.1,"G1: load now above forecast"
+TICK,burst_P,14:03:19,1995-08-31T08:43,5,5,5,predictive,185.1,129.4,99.1,"G1: load now above forecast"
+TICK,burst_P,14:03:34,1995-08-31T08:43,5,5,4,predictive,151,135.2,99.1,"G1: load now above forecast"
+TICK,burst_P,14:03:51,1995-08-31T08:43,5,5,4,predictive,151,135.2,99.1,"G1: load now above forecast"
+PROGRESS,1995-08-31T08:43,planned=74,done=73,ok=34,slow=10,failed=29,inFlight=1
+TICK,burst_P,14:04:06,1995-08-31T08:44,5,5,4,predictive,151,135.2,99.1,"G1: load now above forecast"
+TICK,burst_P,14:04:22,1995-08-31T08:44,5,5,4,predictive,151,135.2,99.1,"G1: load now above forecast"
+TICK,burst_P,14:04:37,1995-08-31T08:44,5,5,5,predictive,183.5,145.3,99.1,"G1: load now above forecast"
+TICK,burst_P,14:04:53,1995-08-31T08:44,5,5,5,predictive,183.5,145.3,99.1,"G1: load now above forecast"
+TICK,burst_P,14:05:08,1995-08-31T08:45,5,5,5,predictive,183.5,145.3,99.1,"G1: load now above forecast"
+MIN,run,trace_minute,planned,sent,ok,slow,failed,p95_ms
+MIN,burst_P,1995-08-31T08:00,78,78,73,5,0,2137
+MIN,burst_P,1995-08-31T08:01,66,66,62,4,0,2233
+MIN,burst_P,1995-08-31T08:02,55,55,52,3,0,2178
+MIN,burst_P,1995-08-31T08:03,53,53,52,1,0,1287
+MIN,burst_P,1995-08-31T08:04,68,68,63,5,0,2112
+MIN,burst_P,1995-08-31T08:05,198,198,0,18,180,11280
+MIN,burst_P,1995-08-31T08:06,145,145,0,0,145,11302
+MIN,burst_P,1995-08-31T08:07,66,66,0,0,66,11290
+MIN,burst_P,1995-08-31T08:08,75,75,0,0,75,11315
+MIN,burst_P,1995-08-31T08:09,72,72,0,0,72,11312
+MIN,burst_P,1995-08-31T08:10,100,100,0,0,100,11300
+MIN,burst_P,1995-08-31T08:11,119,119,5,11,103,11309
+MIN,burst_P,1995-08-31T08:12,195,195,0,0,195,11295
+MIN,burst_P,1995-08-31T08:13,183,183,0,0,183,11316
+MIN,burst_P,1995-08-31T08:14,91,91,0,0,91,11296
+MIN,burst_P,1995-08-31T08:15,76,76,0,0,76,11328
+MIN,burst_P,1995-08-31T08:16,75,75,0,0,75,11314
+MIN,burst_P,1995-08-31T08:17,55,55,0,0,55,11327
+MIN,burst_P,1995-08-31T08:18,90,90,7,0,83,11312
+MIN,burst_P,1995-08-31T08:19,66,66,16,0,50,11308
+MIN,burst_P,1995-08-31T08:20,240,240,0,2,238,11312
+MIN,burst_P,1995-08-31T08:21,265,265,0,0,265,11309
+MIN,burst_P,1995-08-31T08:22,103,103,0,0,103,11327
+MIN,burst_P,1995-08-31T08:23,100,100,0,0,100,11304
+MIN,burst_P,1995-08-31T08:24,108,108,0,0,108,11332
+MIN,burst_P,1995-08-31T08:25,100,100,0,0,100,11303
+MIN,burst_P,1995-08-31T08:26,66,66,0,0,66,11324
+MIN,burst_P,1995-08-31T08:27,270,270,0,0,270,11324
+MIN,burst_P,1995-08-31T08:28,258,258,0,0,258,11334
+MIN,burst_P,1995-08-31T08:29,77,77,0,2,75,11310
+MIN,burst_P,1995-08-31T08:30,89,89,12,11,66,11335
+MIN,burst_P,1995-08-31T08:31,98,98,13,8,77,11320
+MIN,burst_P,1995-08-31T08:32,96,96,13,3,80,11362
+MIN,burst_P,1995-08-31T08:33,92,92,19,2,71,11313
+MIN,burst_P,1995-08-31T08:34,71,71,25,19,27,11305
+MIN,burst_P,1995-08-31T08:35,207,207,45,126,36,10003
+MIN,burst_P,1995-08-31T08:36,174,174,112,62,0,6718
+MIN,burst_P,1995-08-31T08:37,110,110,98,12,0,2795
+MIN,burst_P,1995-08-31T08:38,95,95,91,4,0,1484
+MIN,burst_P,1995-08-31T08:39,80,80,74,6,0,2591
+MIN,burst_P,1995-08-31T08:40,57,57,53,4,0,2507
+MIN,burst_P,1995-08-31T08:41,203,203,106,96,1,6573
+MIN,burst_P,1995-08-31T08:42,234,234,20,83,131,11383
+MIN,burst_P,1995-08-31T08:43,74,74,35,10,29,11317
+MIN,burst_P,1995-08-31T08:44,105,105,94,11,0,2361
+TOTAL,burst_P,sent=5298,ok=1140,slow=508,failed=3650,slo_ok_pct=21.52,violation_pct=78.48,p95_ms=11314

@@ -1,0 +1,266 @@
+PREROLL,burst_R,360s
+START,burst_R,trace=1995-08-31T08:00,minutes=45,realStartUtc=2026-11-26T15:05:00.000Z
+TICK,run,utc,trace_minute,pods_total,pods_ready,desired,mode,load_now,forecast_at_h,horizon_s,reason
+TICK,burst_R,15:05:17,1995-08-31T08:00,3,3,3,reactive,95,,99.1,"reactive mode"
+TICK,burst_R,15:05:34,1995-08-31T08:00,3,3,3,reactive,95,,99.1,"reactive mode"
+TICK,burst_R,15:05:49,1995-08-31T08:00,3,3,3,reactive,95,,99.1,"reactive mode"
+PROGRESS,1995-08-31T08:00,planned=78,done=77,ok=73,slow=4,failed=0,inFlight=1
+TICK,burst_R,15:06:05,1995-08-31T08:01,3,3,3,reactive,95,,99.1,"reactive mode"
+TICK,burst_R,15:06:20,1995-08-31T08:01,3,3,3,reactive,95,,99.1,"reactive mode"
+TICK,burst_R,15:06:37,1995-08-31T08:01,3,3,2,reactive,76.1,,99.1,"reactive mode"
+TICK,burst_R,15:06:52,1995-08-31T08:01,3,3,2,reactive,76.1,,99.1,"reactive mode"
+PROGRESS,1995-08-31T08:01,planned=66,done=65,ok=62,slow=3,failed=0,inFlight=1
+TICK,burst_R,15:07:08,1995-08-31T08:02,3,3,2,reactive,76.1,,99.1,"reactive mode"
+TICK,burst_R,15:07:23,1995-08-31T08:02,3,3,2,reactive,76.1,,99.1,"reactive mode"
+TICK,burst_R,15:07:39,1995-08-31T08:02,3,3,2,reactive,67.2,,99.1,"reactive mode"
+TICK,burst_R,15:07:54,1995-08-31T08:02,3,3,2,reactive,67.2,,99.1,"reactive mode"
+PROGRESS,1995-08-31T08:02,planned=55,done=54,ok=53,slow=1,failed=0,inFlight=1
+TICK,burst_R,15:08:11,1995-08-31T08:03,3,3,2,reactive,67.2,,99.1,"reactive mode"
+TICK,burst_R,15:08:26,1995-08-31T08:03,3,3,2,reactive,67.2,,99.1,"reactive mode"
+TICK,burst_R,15:08:42,1995-08-31T08:03,3,3,2,reactive,58.2,,99.1,"reactive mode"
+TICK,burst_R,15:08:57,1995-08-31T08:03,3,3,2,reactive,58.2,,99.1,"reactive mode"
+PROGRESS,1995-08-31T08:03,planned=53,done=52,ok=51,slow=1,failed=0,inFlight=1
+TICK,burst_R,15:09:14,1995-08-31T08:04,3,3,2,reactive,58.2,,99.1,"reactive mode"
+TICK,burst_R,15:09:29,1995-08-31T08:04,3,3,2,reactive,55.7,,99.1,"reactive mode"
+TICK,burst_R,15:09:45,1995-08-31T08:04,3,3,2,reactive,55.7,,99.1,"reactive mode"
+TICK,burst_R,15:10:00,1995-08-31T08:05,3,3,2,reactive,55.7,,99.1,"reactive mode"
+PROGRESS,1995-08-31T08:04,planned=68,done=67,ok=66,slow=1,failed=0,inFlight=1
+TICK,burst_R,15:10:16,1995-08-31T08:05,3,3,2,reactive,55.7,,99.1,"reactive mode"
+TICK,burst_R,15:10:31,1995-08-31T08:05,3,3,2,reactive,64.7,,99.1,"reactive mode"
+TICK,burst_R,15:10:48,1995-08-31T08:05,3,3,2,reactive,64.7,,99.1,"reactive mode"
+PROGRESS,1995-08-31T08:05,planned=198,done=165,ok=0,slow=41,failed=124,inFlight=33
+TICK,burst_R,15:11:03,1995-08-31T08:06,3,3,2,reactive,64.7,,99.1,"reactive mode"
+TICK,burst_R,15:11:19,1995-08-31T08:06,3,3,2,reactive,64.7,,99.1,"reactive mode"
+TICK,burst_R,15:11:34,1995-08-31T08:06,3,3,3,reactive,96.1,,99.1,"reactive mode"
+TICK,burst_R,15:11:51,1995-08-31T08:06,3,3,3,reactive,96.1,,99.1,"reactive mode"
+PROGRESS,1995-08-31T08:06,planned=145,done=121,ok=0,slow=0,failed=121,inFlight=24
+TICK,burst_R,15:12:06,1995-08-31T08:07,3,3,3,reactive,96.1,,99.1,"reactive mode"
+TICK,burst_R,15:12:22,1995-08-31T08:07,3,3,3,reactive,96.1,,99.1,"reactive mode"
+TICK,burst_R,15:12:37,1995-08-31T08:07,3,3,2,reactive,75.6,,99.1,"reactive mode"
+TICK,burst_R,15:12:53,1995-08-31T08:07,3,3,2,reactive,75.6,,99.1,"reactive mode"
+PROGRESS,1995-08-31T08:07,planned=66,done=57,ok=0,slow=4,failed=53,inFlight=9
+TICK,burst_R,15:13:08,1995-08-31T08:08,3,3,2,reactive,75.6,,99.1,"reactive mode"
+TICK,burst_R,15:13:25,1995-08-31T08:08,3,3,2,reactive,75.6,,99.1,"reactive mode"
+TICK,burst_R,15:13:40,1995-08-31T08:08,4,3,4,reactive,156.7,,99.1,"reactive mode"
+TICK,burst_R,15:13:55,1995-08-31T08:08,4,3,4,reactive,156.7,,99.1,"reactive mode"
+PROGRESS,1995-08-31T08:08,planned=75,done=70,ok=45,slow=11,failed=14,inFlight=5
+TICK,burst_R,15:14:12,1995-08-31T08:09,4,3,4,reactive,156.7,,99.1,"reactive mode"
+TICK,burst_R,15:14:28,1995-08-31T08:09,4,3,4,reactive,130.7,,99.1,"reactive mode"
+TICK,burst_R,15:14:43,1995-08-31T08:09,4,3,4,reactive,130.7,,99.1,"reactive mode"
+TICK,burst_R,15:14:59,1995-08-31T08:09,4,3,4,reactive,130.7,,99.1,"reactive mode"
+PROGRESS,1995-08-31T08:09,planned=72,done=71,ok=55,slow=6,failed=10,inFlight=1
+TICK,burst_R,15:15:14,1995-08-31T08:10,4,4,4,reactive,130.7,,99.1,"reactive mode"
+TICK,burst_R,15:15:30,1995-08-31T08:10,4,4,3,reactive,88.5,,99.1,"reactive mode"
+TICK,burst_R,15:15:45,1995-08-31T08:10,4,4,3,reactive,88.5,,99.1,"reactive mode"
+TICK,burst_R,15:16:02,1995-08-31T08:11,4,4,3,reactive,88.5,,99.1,"reactive mode"
+PROGRESS,1995-08-31T08:10,planned=100,done=98,ok=82,slow=16,failed=0,inFlight=2
+TICK,burst_R,15:16:17,1995-08-31T08:11,4,4,3,reactive,88.5,,99.1,"reactive mode"
+TICK,burst_R,15:16:33,1995-08-31T08:11,4,4,3,reactive,104.4,,99.1,"reactive mode"
+TICK,burst_R,15:16:48,1995-08-31T08:11,4,4,3,reactive,104.4,,99.1,"reactive mode"
+PROGRESS,1995-08-31T08:11,planned=119,done=116,ok=79,slow=30,failed=7,inFlight=3
+TICK,burst_R,15:17:05,1995-08-31T08:12,4,4,3,reactive,104.4,,99.1,"reactive mode"
+TICK,burst_R,15:17:20,1995-08-31T08:12,4,4,3,reactive,104.4,,99.1,"reactive mode"
+TICK,burst_R,15:17:36,1995-08-31T08:12,4,4,4,reactive,124.9,,99.1,"reactive mode"
+TICK,burst_R,15:17:51,1995-08-31T08:12,4,4,4,reactive,124.9,,99.1,"reactive mode"
+PROGRESS,1995-08-31T08:12,planned=195,done=175,ok=46,slow=72,failed=57,inFlight=20
+TICK,burst_R,15:18:08,1995-08-31T08:13,4,4,4,reactive,124.9,,99.1,"reactive mode"
+TICK,burst_R,15:18:23,1995-08-31T08:13,4,4,4,reactive,124.9,,99.1,"reactive mode"
+TICK,burst_R,15:18:39,1995-08-31T08:13,5,4,5,reactive,168.1,,99.1,"reactive mode"
+TICK,burst_R,15:18:54,1995-08-31T08:13,5,4,5,reactive,168.1,,99.1,"reactive mode"
+PROGRESS,1995-08-31T08:13,planned=183,done=160,ok=39,slow=33,failed=88,inFlight=23
+TICK,burst_R,15:19:10,1995-08-31T08:14,5,4,5,reactive,168.1,,99.1,"reactive mode"
+TICK,burst_R,15:19:25,1995-08-31T08:14,5,4,5,reactive,168.1,,99.1,"reactive mode"
+TICK,burst_R,15:19:42,1995-08-31T08:14,5,4,3,reactive,118.2,,99.1,"reactive mode"
+TICK,burst_R,15:19:57,1995-08-31T08:14,5,4,3,reactive,118.2,,99.1,"reactive mode"
+PROGRESS,1995-08-31T08:14,planned=91,done=81,ok=39,slow=4,failed=38,inFlight=10
+TICK,burst_R,15:20:13,1995-08-31T08:15,5,5,3,reactive,118.2,,99.1,"reactive mode"
+TICK,burst_R,15:20:28,1995-08-31T08:15,5,5,3,reactive,115.3,,99.2,"reactive mode"
+TICK,burst_R,15:20:45,1995-08-31T08:15,5,5,3,reactive,115.3,,99.2,"reactive mode"
+TICK,burst_R,15:21:00,1995-08-31T08:16,5,5,3,reactive,115.3,,99.2,"reactive mode"
+PROGRESS,1995-08-31T08:15,planned=76,done=74,ok=56,slow=7,failed=11,inFlight=2
+TICK,burst_R,15:21:16,1995-08-31T08:16,5,5,3,reactive,115.3,,99.2,"reactive mode"
+TICK,burst_R,15:21:31,1995-08-31T08:16,5,5,4,reactive,137.4,,99.2,"reactive mode"
+TICK,burst_R,15:21:47,1995-08-31T08:16,5,5,4,reactive,137.4,,99.2,"reactive mode"
+PROGRESS,1995-08-31T08:16,planned=75,done=74,ok=69,slow=5,failed=0,inFlight=1
+TICK,burst_R,15:22:02,1995-08-31T08:17,5,5,4,reactive,137.4,,99.2,"reactive mode"
+TICK,burst_R,15:22:19,1995-08-31T08:17,5,5,4,reactive,137.4,,99.2,"reactive mode"
+TICK,burst_R,15:22:34,1995-08-31T08:17,5,5,2,reactive,72.9,,99.2,"reactive mode"
+TICK,burst_R,15:22:50,1995-08-31T08:17,5,5,2,reactive,72.9,,99.2,"reactive mode"
+PROGRESS,1995-08-31T08:17,planned=55,done=54,ok=53,slow=1,failed=0,inFlight=1
+TICK,burst_R,15:23:05,1995-08-31T08:18,5,5,2,reactive,72.9,,99.2,"reactive mode"
+TICK,burst_R,15:23:22,1995-08-31T08:18,5,5,2,reactive,72.9,,99.2,"reactive mode"
+TICK,burst_R,15:23:37,1995-08-31T08:18,5,5,2,reactive,50.3,,99.2,"reactive mode"
+TICK,burst_R,15:23:53,1995-08-31T08:18,5,5,2,reactive,50.3,,99.2,"reactive mode"
+PROGRESS,1995-08-31T08:18,planned=90,done=88,ok=81,slow=7,failed=0,inFlight=2
+TICK,burst_R,15:24:08,1995-08-31T08:19,5,5,2,reactive,50.3,,99.2,"reactive mode"
+TICK,burst_R,15:24:25,1995-08-31T08:19,5,5,2,reactive,50.3,,99.2,"reactive mode"
+TICK,burst_R,15:24:40,1995-08-31T08:19,4,4,3,reactive,82.5,,99.2,"reactive mode"
+TICK,burst_R,15:24:56,1995-08-31T08:19,4,4,3,reactive,82.5,,99.2,"reactive mode"
+PROGRESS,1995-08-31T08:19,planned=66,done=65,ok=64,slow=0,failed=1,inFlight=1
+TICK,burst_R,15:25:11,1995-08-31T08:20,4,4,3,reactive,82.5,,99.2,"reactive mode"
+TICK,burst_R,15:25:27,1995-08-31T08:20,4,4,2,reactive,65.1,,99.2,"reactive mode"
+TICK,burst_R,15:25:42,1995-08-31T08:20,4,4,2,reactive,65.1,,99.2,"reactive mode"
+TICK,burst_R,15:25:59,1995-08-31T08:20,4,4,2,reactive,65.1,,99.2,"reactive mode"
+PROGRESS,1995-08-31T08:20,planned=240,done=204,ok=17,slow=75,failed=112,inFlight=36
+TICK,burst_R,15:26:14,1995-08-31T08:21,4,4,2,reactive,65.1,,99.2,"reactive mode"
+TICK,burst_R,15:26:30,1995-08-31T08:21,4,4,4,reactive,154.4,,99.2,"reactive mode"
+TICK,burst_R,15:26:45,1995-08-31T08:21,4,4,4,reactive,154.4,,99.2,"reactive mode"
+TICK,burst_R,15:27:02,1995-08-31T08:22,4,4,4,reactive,154.4,,99.2,"reactive mode"
+PROGRESS,1995-08-31T08:21,planned=265,done=221,ok=0,slow=5,failed=216,inFlight=44
+TICK,burst_R,15:27:17,1995-08-31T08:22,4,4,4,reactive,154.4,,99.2,"reactive mode"
+TICK,burst_R,15:27:33,1995-08-31T08:22,4,4,3,reactive,93.8,,99.2,"reactive mode"
+TICK,burst_R,15:27:48,1995-08-31T08:22,4,4,3,reactive,93.8,,99.2,"reactive mode"
+PROGRESS,1995-08-31T08:22,planned=103,done=86,ok=0,slow=0,failed=86,inFlight=17
+TICK,burst_R,15:28:04,1995-08-31T08:23,4,4,3,reactive,93.8,,99.2,"reactive mode"
+TICK,burst_R,15:28:19,1995-08-31T08:23,4,4,3,reactive,93.8,,99.2,"reactive mode"
+TICK,burst_R,15:28:36,1995-08-31T08:23,4,4,4,reactive,142.1,,99.2,"reactive mode"
+TICK,burst_R,15:28:51,1995-08-31T08:23,4,4,4,reactive,142.1,,99.2,"reactive mode"
+PROGRESS,1995-08-31T08:23,planned=100,done=91,ok=7,slow=10,failed=74,inFlight=9
+TICK,burst_R,15:29:07,1995-08-31T08:24,4,4,4,reactive,142.1,,99.2,"reactive mode"
+TICK,burst_R,15:29:22,1995-08-31T08:24,4,4,4,reactive,142.1,,99.2,"reactive mode"
+TICK,burst_R,15:29:39,1995-08-31T08:24,6,4,6,reactive,208,,99.2,"reactive mode"
+TICK,burst_R,15:29:54,1995-08-31T08:24,6,4,6,reactive,208,,99.2,"reactive mode"
+PROGRESS,1995-08-31T08:24,planned=108,done=95,ok=28,slow=19,failed=48,inFlight=13
+TICK,burst_R,15:30:10,1995-08-31T08:25,6,4,6,reactive,208,,99.2,"reactive mode"
+TICK,burst_R,15:30:25,1995-08-31T08:25,6,4,6,reactive,208,,99.2,"reactive mode"
+TICK,burst_R,15:30:42,1995-08-31T08:25,6,4,4,reactive,144.1,,99.2,"reactive mode"
+TICK,burst_R,15:30:57,1995-08-31T08:25,6,4,4,reactive,144.1,,99.2,"reactive mode"
+PROGRESS,1995-08-31T08:25,planned=100,done=93,ok=52,slow=16,failed=25,inFlight=7
+TICK,burst_R,15:31:13,1995-08-31T08:26,6,6,4,reactive,144.1,,99.2,"reactive mode"
+TICK,burst_R,15:31:28,1995-08-31T08:26,6,6,4,reactive,136.7,,100.5,"reactive mode"
+TICK,burst_R,15:31:44,1995-08-31T08:26,6,6,4,reactive,136.7,,100.5,"reactive mode"
+TICK,burst_R,15:31:59,1995-08-31T08:26,6,6,4,reactive,136.7,,100.5,"reactive mode"
+PROGRESS,1995-08-31T08:26,planned=66,done=65,ok=53,slow=10,failed=2,inFlight=1
+TICK,burst_R,15:32:16,1995-08-31T08:27,6,6,4,reactive,136.7,,100.5,"reactive mode"
+TICK,burst_R,15:32:31,1995-08-31T08:27,6,6,3,reactive,83.1,,100.5,"reactive mode"
+TICK,burst_R,15:32:47,1995-08-31T08:27,6,6,3,reactive,83.1,,100.5,"reactive mode"
+TICK,burst_R,15:33:02,1995-08-31T08:28,6,6,3,reactive,83.1,,100.5,"reactive mode"
+PROGRESS,1995-08-31T08:27,planned=270,done=239,ok=44,slow=115,failed=80,inFlight=31
+TICK,burst_R,15:33:19,1995-08-31T08:28,6,6,3,reactive,83.1,,100.5,"reactive mode"
+TICK,burst_R,15:33:34,1995-08-31T08:28,6,6,6,reactive,206.9,,100.5,"reactive mode"
+TICK,burst_R,15:33:50,1995-08-31T08:28,6,6,6,reactive,206.9,,100.5,"reactive mode"
+PROGRESS,1995-08-31T08:28,planned=258,done=224,ok=8,slow=75,failed=141,inFlight=34
+TICK,burst_R,15:34:05,1995-08-31T08:29,6,6,6,reactive,206.9,,100.5,"reactive mode"
+TICK,burst_R,15:34:22,1995-08-31T08:29,6,6,6,reactive,206.9,,100.5,"reactive mode"
+TICK,burst_R,15:34:37,1995-08-31T08:29,6,6,5,reactive,195.6,,100.5,"reactive mode"
+TICK,burst_R,15:34:53,1995-08-31T08:29,6,6,5,reactive,195.6,,100.5,"reactive mode"
+PROGRESS,1995-08-31T08:29,planned=77,done=71,ok=34,slow=11,failed=26,inFlight=6
+TICK,burst_R,15:35:08,1995-08-31T08:30,6,6,5,reactive,195.6,,100.5,"reactive mode"
+TICK,burst_R,15:35:24,1995-08-31T08:30,6,6,5,reactive,195.6,,100.5,"reactive mode"
+TICK,burst_R,15:35:39,1995-08-31T08:30,6,6,4,reactive,155.1,,100.5,"reactive mode"
+TICK,burst_R,15:35:56,1995-08-31T08:30,6,6,4,reactive,155.1,,100.5,"reactive mode"
+PROGRESS,1995-08-31T08:30,planned=89,done=88,ok=72,slow=5,failed=11,inFlight=1
+TICK,burst_R,15:36:11,1995-08-31T08:31,6,6,4,reactive,155.1,,100.5,"reactive mode"
+TICK,burst_R,15:36:27,1995-08-31T08:31,6,6,4,reactive,147.5,,100.5,"reactive mode"
+TICK,burst_R,15:36:42,1995-08-31T08:31,6,6,4,reactive,147.5,,100.5,"reactive mode"
+TICK,burst_R,15:36:59,1995-08-31T08:31,6,6,4,reactive,147.5,,100.5,"reactive mode"
+PROGRESS,1995-08-31T08:31,planned=98,done=96,ok=94,slow=2,failed=0,inFlight=2
+TICK,burst_R,15:37:14,1995-08-31T08:32,6,6,4,reactive,147.5,,100.5,"reactive mode"
+TICK,burst_R,15:37:30,1995-08-31T08:32,6,6,3,reactive,96.2,,100.5,"reactive mode"
+TICK,burst_R,15:37:45,1995-08-31T08:32,6,6,3,reactive,96.2,,100.5,"reactive mode"
+TICK,burst_R,15:38:02,1995-08-31T08:33,6,6,3,reactive,96.2,,100.5,"reactive mode"
+PROGRESS,1995-08-31T08:32,planned=96,done=95,ok=86,slow=9,failed=0,inFlight=1
+TICK,burst_R,15:38:17,1995-08-31T08:33,6,6,3,reactive,96.2,,100.5,"reactive mode"
+TICK,burst_R,15:38:33,1995-08-31T08:33,6,6,3,reactive,98.9,,100.5,"reactive mode"
+TICK,burst_R,15:38:48,1995-08-31T08:33,6,6,3,reactive,98.9,,100.5,"reactive mode"
+PROGRESS,1995-08-31T08:33,planned=92,done=91,ok=87,slow=4,failed=0,inFlight=1
+TICK,burst_R,15:39:04,1995-08-31T08:34,6,6,3,reactive,98.9,,100.5,"reactive mode"
+TICK,burst_R,15:39:19,1995-08-31T08:34,6,6,3,reactive,98.9,,100.5,"reactive mode"
+TICK,burst_R,15:39:35,1995-08-31T08:34,5,5,3,reactive,88.7,,100.5,"reactive mode"
+TICK,burst_R,15:39:51,1995-08-31T08:34,5,5,3,reactive,88.7,,100.5,"reactive mode"
+PROGRESS,1995-08-31T08:34,planned=71,done=70,ok=69,slow=1,failed=0,inFlight=1
+TICK,burst_R,15:40:07,1995-08-31T08:35,5,5,3,reactive,88.7,,100.5,"reactive mode"
+TICK,burst_R,15:40:22,1995-08-31T08:35,5,5,3,reactive,88.7,,100.5,"reactive mode"
+TICK,burst_R,15:40:39,1995-08-31T08:35,4,4,2,reactive,69.5,,100.5,"reactive mode"
+TICK,burst_R,15:40:54,1995-08-31T08:35,4,4,2,reactive,69.5,,100.5,"reactive mode"
+PROGRESS,1995-08-31T08:35,planned=207,done=186,ok=64,slow=97,failed=25,inFlight=21
+TICK,burst_R,15:41:10,1995-08-31T08:36,4,4,2,reactive,69.5,,100.5,"reactive mode"
+TICK,burst_R,15:41:25,1995-08-31T08:36,5,4,5,reactive,179.9,,100.5,"reactive mode"
+TICK,burst_R,15:41:42,1995-08-31T08:36,5,4,5,reactive,179.9,,100.5,"reactive mode"
+TICK,burst_R,15:41:57,1995-08-31T08:36,5,4,5,reactive,179.9,,100.5,"reactive mode"
+PROGRESS,1995-08-31T08:36,planned=174,done=160,ok=26,slow=74,failed=60,inFlight=14
+TICK,burst_R,15:42:13,1995-08-31T08:37,5,4,5,reactive,179.9,,100.5,"reactive mode"
+TICK,burst_R,15:42:28,1995-08-31T08:37,5,4,5,reactive,161.5,,100.5,"reactive mode"
+TICK,burst_R,15:42:44,1995-08-31T08:37,5,4,5,reactive,161.5,,100.5,"reactive mode"
+TICK,burst_R,15:42:59,1995-08-31T08:37,5,5,5,reactive,161.5,,100.5,"reactive mode"
+PROGRESS,1995-08-31T08:37,planned=110,done=106,ok=49,slow=42,failed=15,inFlight=4
+TICK,burst_R,15:43:16,1995-08-31T08:38,5,5,5,reactive,161.5,,100.8,"reactive mode"
+TICK,burst_R,15:43:31,1995-08-31T08:38,5,5,4,reactive,149.1,,100.8,"reactive mode"
+TICK,burst_R,15:43:47,1995-08-31T08:38,5,5,4,reactive,149.1,,100.8,"reactive mode"
+TICK,burst_R,15:44:02,1995-08-31T08:39,5,5,4,reactive,149.1,,100.8,"reactive mode"
+PROGRESS,1995-08-31T08:38,planned=95,done=93,ok=80,slow=13,failed=0,inFlight=2
+TICK,burst_R,15:44:19,1995-08-31T08:39,5,5,4,reactive,149.1,,100.8,"reactive mode"
+TICK,burst_R,15:44:34,1995-08-31T08:39,5,5,3,reactive,95,,100.8,"reactive mode"
+TICK,burst_R,15:44:50,1995-08-31T08:39,5,5,3,reactive,95,,100.8,"reactive mode"
+PROGRESS,1995-08-31T08:39,planned=80,done=78,ok=75,slow=3,failed=0,inFlight=2
+TICK,burst_R,15:45:05,1995-08-31T08:40,5,5,3,reactive,95,,100.8,"reactive mode"
+TICK,burst_R,15:45:22,1995-08-31T08:40,5,5,3,reactive,95,,100.8,"reactive mode"
+TICK,burst_R,15:45:37,1995-08-31T08:40,5,5,2,reactive,75.6,,100.8,"reactive mode"
+TICK,burst_R,15:45:53,1995-08-31T08:40,5,5,2,reactive,75.6,,100.8,"reactive mode"
+PROGRESS,1995-08-31T08:40,planned=57,done=56,ok=53,slow=3,failed=0,inFlight=1
+TICK,burst_R,15:46:08,1995-08-31T08:41,5,5,2,reactive,75.6,,100.8,"reactive mode"
+TICK,burst_R,15:46:24,1995-08-31T08:41,5,5,2,reactive,75.6,,100.8,"reactive mode"
+TICK,burst_R,15:46:39,1995-08-31T08:41,5,5,2,reactive,59,,100.8,"reactive mode"
+TICK,burst_R,15:46:56,1995-08-31T08:41,5,5,2,reactive,59,,100.8,"reactive mode"
+PROGRESS,1995-08-31T08:41,planned=203,done=196,ok=83,slow=105,failed=8,inFlight=7
+TICK,burst_R,15:47:11,1995-08-31T08:42,5,5,2,reactive,59,,100.8,"reactive mode"
+TICK,burst_R,15:47:27,1995-08-31T08:42,5,5,5,reactive,192.2,,100.8,"reactive mode"
+TICK,burst_R,15:47:42,1995-08-31T08:42,5,5,5,reactive,192.2,,100.8,"reactive mode"
+TICK,burst_R,15:47:59,1995-08-31T08:42,5,5,5,reactive,192.2,,100.8,"reactive mode"
+PROGRESS,1995-08-31T08:42,planned=234,done=209,ok=17,slow=113,failed=79,inFlight=25
+TICK,burst_R,15:48:14,1995-08-31T08:43,5,5,5,reactive,192.2,,100.8,"reactive mode"
+TICK,burst_R,15:48:30,1995-08-31T08:43,5,5,5,reactive,182.7,,100.8,"reactive mode"
+TICK,burst_R,15:48:45,1995-08-31T08:43,5,5,5,reactive,182.7,,100.8,"reactive mode"
+TICK,burst_R,15:49:02,1995-08-31T08:44,5,5,5,reactive,182.7,,100.8,"reactive mode"
+PROGRESS,1995-08-31T08:43,planned=74,done=73,ok=47,slow=12,failed=14,inFlight=1
+TICK,burst_R,15:49:17,1995-08-31T08:44,5,5,5,reactive,182.7,,100.8,"reactive mode"
+TICK,burst_R,15:49:33,1995-08-31T08:44,5,5,4,reactive,146.2,,100.8,"reactive mode"
+TICK,burst_R,15:49:48,1995-08-31T08:44,5,5,4,reactive,146.2,,100.8,"reactive mode"
+TICK,burst_R,15:50:05,1995-08-31T08:45,5,5,4,reactive,146.2,,100.8,"reactive mode"
+MIN,run,trace_minute,planned,sent,ok,slow,failed,p95_ms
+MIN,burst_R,1995-08-31T08:00,78,78,74,4,0,2114
+MIN,burst_R,1995-08-31T08:01,66,66,62,4,0,2230
+MIN,burst_R,1995-08-31T08:02,55,55,54,1,0,1303
+MIN,burst_R,1995-08-31T08:03,53,53,52,1,0,922
+MIN,burst_R,1995-08-31T08:04,68,68,66,2,0,1659
+MIN,burst_R,1995-08-31T08:05,198,198,0,41,157,11398
+MIN,burst_R,1995-08-31T08:06,145,145,0,0,145,11409
+MIN,burst_R,1995-08-31T08:07,66,66,0,6,60,11452
+MIN,burst_R,1995-08-31T08:08,75,75,45,11,19,11455
+MIN,burst_R,1995-08-31T08:09,72,72,56,6,10,11456
+MIN,burst_R,1995-08-31T08:10,100,100,83,17,0,3253
+MIN,burst_R,1995-08-31T08:11,119,119,80,32,7,10002
+MIN,burst_R,1995-08-31T08:12,195,195,46,77,72,11403
+MIN,burst_R,1995-08-31T08:13,183,183,40,37,106,11438
+MIN,burst_R,1995-08-31T08:14,91,91,39,5,47,11424
+MIN,burst_R,1995-08-31T08:15,76,76,58,7,11,10003
+MIN,burst_R,1995-08-31T08:16,75,75,70,5,0,2415
+MIN,burst_R,1995-08-31T08:17,55,55,54,1,0,1651
+MIN,burst_R,1995-08-31T08:18,90,90,83,7,0,2352
+MIN,burst_R,1995-08-31T08:19,66,66,65,0,1,1657
+MIN,burst_R,1995-08-31T08:20,240,240,17,78,145,11443
+MIN,burst_R,1995-08-31T08:21,265,265,0,5,260,11427
+MIN,burst_R,1995-08-31T08:22,103,103,0,0,103,11432
+MIN,burst_R,1995-08-31T08:23,100,100,7,10,83,11441
+MIN,burst_R,1995-08-31T08:24,108,108,30,19,59,11418
+MIN,burst_R,1995-08-31T08:25,100,100,54,16,30,11410
+MIN,burst_R,1995-08-31T08:26,66,66,53,11,2,7024
+MIN,burst_R,1995-08-31T08:27,270,270,46,118,106,11409
+MIN,burst_R,1995-08-31T08:28,258,258,8,80,170,11430
+MIN,burst_R,1995-08-31T08:29,77,77,35,11,31,11448
+MIN,burst_R,1995-08-31T08:30,89,89,73,5,11,11420
+MIN,burst_R,1995-08-31T08:31,98,98,95,3,0,1903
+MIN,burst_R,1995-08-31T08:32,96,96,87,9,0,2374
+MIN,burst_R,1995-08-31T08:33,92,92,88,4,0,1923
+MIN,burst_R,1995-08-31T08:34,71,71,69,2,0,1505
+MIN,burst_R,1995-08-31T08:35,207,207,64,105,38,11197
+MIN,burst_R,1995-08-31T08:36,174,174,26,83,65,11417
+MIN,burst_R,1995-08-31T08:37,110,110,50,45,15,11416
+MIN,burst_R,1995-08-31T08:38,95,95,82,13,0,7655
+MIN,burst_R,1995-08-31T08:39,80,80,77,3,0,1701
+MIN,burst_R,1995-08-31T08:40,57,57,53,4,0,2115
+MIN,burst_R,1995-08-31T08:41,203,203,83,112,8,9744
+MIN,burst_R,1995-08-31T08:42,234,234,17,122,95,11499
+MIN,burst_R,1995-08-31T08:43,74,74,48,12,14,10072
+MIN,burst_R,1995-08-31T08:44,105,105,91,14,0,2459
+TOTAL,burst_R,sent=5298,ok=2280,slow=1148,failed=1870,slo_ok_pct=43.04,violation_pct=56.96,p95_ms=11422
